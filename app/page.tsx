@@ -84,13 +84,13 @@ export default function Home() {
       {/* Cómo funciona */}
       <section id="como-funciona" className="py-20 px-4">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-4xl font-bold text-center mb-16">¿Cómo funciona?</h2>
+          <h2 className="text-4xl font-bold text-center mb-16 text-gray-900">¿Cómo funciona?</h2>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
             <div className="text-center">
               <div className="bg-indigo-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
                 <span className="text-2xl font-bold text-indigo-600">1</span>
               </div>
-              <h3 className="text-xl font-semibold mb-4">Regístrate</h3>
+              <h3 className="text-xl font-semibold mb-4 text-gray-900">Regístrate</h3>
               <p className="text-gray-600">
                 Crea tu perfil como trabajador o empleador en menos de 2 minutos
               </p>
@@ -99,7 +99,7 @@ export default function Home() {
               <div className="bg-purple-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
                 <span className="text-2xl font-bold text-purple-600">2</span>
               </div>
-              <h3 className="text-xl font-semibold mb-4">Conecta</h3>
+              <h3 className="text-xl font-semibold mb-4 text-gray-900">Conecta</h3>
               <p className="text-gray-600">
                 Busca oportunidades o publica vacantes según tu sector
               </p>
@@ -108,7 +108,7 @@ export default function Home() {
               <div className="bg-pink-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
                 <span className="text-2xl font-bold text-pink-600">3</span>
               </div>
-              <h3 className="text-xl font-semibold mb-4">Trabaja</h3>
+              <h3 className="text-xl font-semibold mb-4 text-gray-900">Trabaja</h3>
               <p className="text-gray-600">
                 Coordina directamente y comienza a trabajar el mismo día
               </p>
@@ -120,12 +120,12 @@ export default function Home() {
       {/* Sectores */}
       <section id="sectores" className="py-20 bg-gray-50 px-4">
         <div className="max-w-7xl mx-auto">
-          <h2 className="text-4xl font-bold text-center mb-16">Sectores principales</h2>
+          <h2 className="text-4xl font-bold text-center mb-16 text-gray-900">Sectores principales</h2>
           <div className="grid grid-cols-2 md:grid-cols-4 gap-6">
             {['Restaurantes', 'Eventos', 'Retail', 'Logística', 'Limpieza', 'Construcción', 'Seguridad', 'Más...'].map((sector) => (
               <div key={sector} className="bg-white p-6 rounded-2xl text-center hover:shadow-lg transition">
                 <div className="text-3xl mb-2">🎯</div>
-                <div className="font-semibold">{sector}</div>
+                <div className="font-semibold text-gray-900">{sector}</div>
               </div>
             ))}
           </div>
